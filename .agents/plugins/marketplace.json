@@ -1,0 +1,20 @@
+{
+  "name": "haojun-local-reviews",
+  "interface": {
+    "displayName": "本地审核技能"
+  },
+  "plugins": [
+    {
+      "name": "codex-short-drama-review",
+      "source": {
+        "source": "local",
+        "path": "./plugins/codex-short-drama-review"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "codex-short-drama-review",
+  "version": "1.0.1",
+  "description": "短剧视频审核的 Codex 独立技能",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "视频审核（Codex 独立版）",
+    "shortDescription": "审核短剧内容、画面和音字质量",
+    "longDescription": "使用本地 OCR、音频转写和原始素材核对短剧质量，逐集交付时间码与可复查证据。",
+    "category": "Productivity",
+    "defaultPrompt": [
+      "审核这些短剧成片，按集列问题、证据和覆盖范围。"
+    ]
+  }
+}
